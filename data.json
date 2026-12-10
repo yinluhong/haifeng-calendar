@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-09 11:12",
- "generated_iso": "2026-12-09T11:12:58",
+ "generated": "2026-12-10 09:19",
+ "generated_iso": "2026-12-10T09:19:00",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -1719,8 +1719,8 @@
    "stats": {
     "stop_n": 35,
     "def_n": 33,
-    "active_rows": 177,
-    "cancel_n": 20,
+    "active_rows": 174,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -2690,7 +2690,7 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC FANGCHENG 2627N·大阪/神户/四日市 CJV2",
+        "text": "SITC FANGCHENG 2627N·大阪/神户/博多 CJV2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -2701,13 +2701,13 @@
         "ports": [
          "大阪",
          "神户",
-         "四日市"
+         "博多"
         ],
         "etd": "12/17",
         "etd_guessed": false
        },
        {
-        "text": "SNL NANJING 2653E·横滨/东京 SKT4",
+        "text": "SNL NANJING 2653E·东京 SKT4",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -2716,7 +2716,6 @@
         "ship": "SNL NANJING",
         "voyage": "2653E",
         "ports": [
-         "横滨",
          "东京"
         ],
         "etd": "12/17",
@@ -2731,11 +2730,11 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SINOTRANS TIANJIN 2651E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "SINOTRANS TIANJIN 取消·名古屋 SKT5",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "SKT5",
         "ship": "SINOTRANS TIANJIN",
         "voyage": "2651E",
@@ -2880,7 +2879,7 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 2653E·名古屋 SKT8(PST2)",
+        "text": "CTS SUTONG 2653E·四日市/名古屋 SKT8(PST2)",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -2889,6 +2888,7 @@
         "ship": "CTS SUTONG",
         "voyage": "2653E",
         "ports": [
+         "四日市",
          "名古屋"
         ],
         "etd": "12/20",
@@ -2958,7 +2958,7 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC QINGDAO 2631N·大阪/神户/名古屋/四日市 CJV2",
+        "text": "SITC QINGDAO 2631N·横滨/神户/名古屋/四日市 CJV2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -2967,7 +2967,7 @@
         "ship": "SITC QINGDAO",
         "voyage": "2631N",
         "ports": [
-         "大阪",
+         "横滨",
          "神户",
          "名古屋",
          "四日市"
@@ -3055,14 +3055,14 @@
       "in_month": true,
       "ships": [
        {
-        "text": "HF LUCKY 2631N·东京/川崎/横滨/清水 CJV3",
+        "text": "SITC DALIAN 2641N·东京/川崎/横滨/清水 CJV3",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "CJV3",
-        "ship": "HF LUCKY",
-        "voyage": "2631N",
+        "ship": "SITC DALIAN",
+        "voyage": "2641N",
         "ports": [
          "东京",
          "川崎",
@@ -3149,11 +3149,11 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 2655E·名古屋 SKT8(PST2)",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "CTS SUTONG 取消·名古屋 SKT8(PST2)",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "SKT8(PST2)",
         "ship": "CTS SUTONG",
         "voyage": "2655E",
@@ -3243,13 +3243,13 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC YANTAI 2635N·大阪/神户/名古屋/四日市 CJV2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "SITC ANHE 取消·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "CJV2",
-        "ship": "SITC YANTAI",
+        "ship": "SITC ANHE",
         "voyage": "2635N",
         "ports": [
          "大阪",
@@ -3397,8 +3397,8 @@
    "stats": {
     "stop_n": 13,
     "def_n": 7,
-    "active_rows": 177,
-    "cancel_n": 20,
+    "active_rows": 174,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -3436,11 +3436,11 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 2655E·名古屋 SKT8(PST2)",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "CTS SUTONG 取消·名古屋 SKT8(PST2)",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "SKT8(PST2)",
         "ship": "CTS SUTONG",
         "voyage": "2655E",
@@ -3530,13 +3530,13 @@
       "in_month": false,
       "ships": [
        {
-        "text": "SITC YANTAI 2635N·大阪/神户/名古屋/四日市 CJV2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "SITC ANHE 取消·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "CJV2",
-        "ship": "SITC YANTAI",
+        "ship": "SITC ANHE",
         "voyage": "2635N",
         "ports": [
          "大阪",
@@ -3767,7 +3767,7 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC FANGCHENG 2701N·大阪/神户/名古屋/四日市 CJV2",
+        "text": "SITC FANGCHENG 2701N·横滨/神户/名古屋/四日市 CJV2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -3776,7 +3776,7 @@
         "ship": "SITC FANGCHENG",
         "voyage": "2701N",
         "ports": [
-         "大阪",
+         "横滨",
          "神户",
          "名古屋",
          "四日市"
@@ -3833,13 +3833,13 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC YOKKAICHI 2701N·东京/川崎/横滨/清水 CJV3",
+        "text": "SITC MINHE 2701N·东京/川崎/横滨/清水 CJV3",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "CJV3",
-        "ship": "SITC YOKKAICHI",
+        "ship": "SITC MINHE",
         "voyage": "2701N",
         "ports": [
          "东京",
@@ -4093,8 +4093,8 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 177,
-    "cancel_n": 20,
+    "active_rows": 174,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -4417,8 +4417,8 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 177,
-    "cancel_n": 20,
+    "active_rows": 174,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
