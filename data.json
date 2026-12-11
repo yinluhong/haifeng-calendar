@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10 09:19",
- "generated_iso": "2026-12-10T09:19:00",
+ "generated": "2026-12-11 09:17",
+ "generated_iso": "2026-12-11T09:17:17",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2708,9 +2708,9 @@
        },
        {
         "text": "SNL NANJING 2653E·东京 SKT4",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "SKT4",
         "ship": "SNL NANJING",
@@ -3395,7 +3395,7 @@
     ]
    ],
    "stats": {
-    "stop_n": 13,
+    "stop_n": 14,
     "def_n": 7,
     "active_rows": 174,
     "cancel_n": 23,
