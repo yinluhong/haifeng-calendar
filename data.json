@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16 16:54",
- "generated_iso": "2026-12-16T16:54:53",
+ "generated": "2026-12-16 17:25",
+ "generated_iso": "2026-12-16T17:25:57",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -1719,7 +1719,7 @@
    "stats": {
     "stop_n": 35,
     "def_n": 33,
-    "active_rows": 175,
+    "active_rows": 174,
     "cancel_n": 22,
     "months": [
      "2026-10",
@@ -2879,16 +2879,15 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 2653E·四日市/名古屋 SKT8(PST2)",
+        "text": "SITC TOYOHASHI 2653E·名古屋 SKT8(PST2)",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT8(PST2)",
-        "ship": "CTS SUTONG",
+        "ship": "SITC TOYOHASHI",
         "voyage": "2653E",
         "ports": [
-         "四日市",
          "名古屋"
         ],
         "etd": "12/20",
@@ -2958,7 +2957,7 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC QINGDAO 2631N·横滨/神户/名古屋/四日市 CJV2",
+        "text": "SITC QINGDAO 2631N·名古屋/四日市 CJV2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -2967,8 +2966,6 @@
         "ship": "SITC QINGDAO",
         "voyage": "2631N",
         "ports": [
-         "横滨",
-         "神户",
          "名古屋",
          "四日市"
         ],
@@ -3089,22 +3086,6 @@
         "etd_guessed": false
        },
        {
-        "text": "YOUCAN 2640E·博多/门司 PSU",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "PSU",
-        "ship": "YOUCAN",
-        "voyage": "2640E",
-        "ports": [
-         "博多",
-         "门司"
-        ],
-        "etd": "12/26",
-        "etd_guessed": false
-       },
-       {
         "text": "SITC OSAKA 2664E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -3149,13 +3130,13 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 取消·名古屋 SKT8(PST2)",
+        "text": "SITC TOYOHASHI 取消·名古屋 SKT8(PST2)",
         "bg": "#CFCFCF",
         "fg": "#A6A6A6",
         "ab": "#D2D2D2",
         "cancelled": true,
         "route": "SKT8(PST2)",
-        "ship": "CTS SUTONG",
+        "ship": "SITC TOYOHASHI",
         "voyage": "2655E",
         "ports": [
          "名古屋"
@@ -3356,13 +3337,13 @@
         "etd_guessed": false
        },
        {
-        "text": "SINOTRANS OSAKA 2701E·博多/门司 PSU",
+        "text": "YOUCAN 2701E·博多/门司 PSU",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "PSU",
-        "ship": "SINOTRANS OSAKA",
+        "ship": "YOUCAN",
         "voyage": "2701E",
         "ports": [
          "博多",
@@ -3395,7 +3376,7 @@
    "stats": {
     "stop_n": 14,
     "def_n": 7,
-    "active_rows": 175,
+    "active_rows": 174,
     "cancel_n": 22,
     "months": [
      "2026-10",
@@ -3434,13 +3415,13 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 取消·名古屋 SKT8(PST2)",
+        "text": "SITC TOYOHASHI 取消·名古屋 SKT8(PST2)",
         "bg": "#CFCFCF",
         "fg": "#A6A6A6",
         "ab": "#D2D2D2",
         "cancelled": true,
         "route": "SKT8(PST2)",
-        "ship": "CTS SUTONG",
+        "ship": "SITC TOYOHASHI",
         "voyage": "2655E",
         "ports": [
          "名古屋"
@@ -3641,13 +3622,13 @@
         "etd_guessed": false
        },
        {
-        "text": "SINOTRANS OSAKA 2701E·博多/门司 PSU",
+        "text": "YOUCAN 2701E·博多/门司 PSU",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "PSU",
-        "ship": "SINOTRANS OSAKA",
+        "ship": "YOUCAN",
         "voyage": "2701E",
         "ports": [
          "博多",
@@ -3701,13 +3682,13 @@
         "etd_guessed": false
        },
        {
-        "text": "CTS SUTONG 2701E·名古屋 SKT8(PST2)",
+        "text": "SITC TOYOHASHI 2701E·名古屋 SKT8(PST2)",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT8(PST2)",
-        "ship": "CTS SUTONG",
+        "ship": "SITC TOYOHASHI",
         "voyage": "2701E",
         "ports": [
          "名古屋"
@@ -3763,7 +3744,7 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SITC FANGCHENG 2701N·横滨/神户/名古屋/四日市 CJV2",
+        "text": "SITC FANGCHENG 2701N·横滨/神户 CJV2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -3773,9 +3754,7 @@
         "voyage": "2701N",
         "ports": [
          "横滨",
-         "神户",
-         "名古屋",
-         "四日市"
+         "神户"
         ],
         "etd": "1/7",
         "etd_guessed": false
@@ -3863,13 +3842,13 @@
         "etd_guessed": false
        },
        {
-        "text": "YOUCAN 2702E·博多/门司 PSU",
+        "text": "SINOTRANS OSAKA 2702E·博多/门司 PSU",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "PSU",
-        "ship": "YOUCAN",
+        "ship": "SINOTRANS OSAKA",
         "voyage": "2702E",
         "ports": [
          "博多",
@@ -4089,7 +4068,7 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 175,
+    "active_rows": 174,
     "cancel_n": 22,
     "months": [
      "2026-10",
@@ -4413,7 +4392,7 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 175,
+    "active_rows": 174,
     "cancel_n": 22,
     "months": [
      "2026-10",
