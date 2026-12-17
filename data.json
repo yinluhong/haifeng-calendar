@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-16 17:25",
- "generated_iso": "2026-12-16T17:25:57",
+ "generated": "2026-12-17 11:04",
+ "generated_iso": "2026-12-17T11:04:18",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -3086,14 +3086,14 @@
         "etd_guessed": false
        },
        {
-        "text": "SITC OSAKA 2664E·东京/常陆那柯/仙台 SKT6",
+        "text": "M. THOMAS 2640E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT6",
-        "ship": "SITC OSAKA",
-        "voyage": "2664E",
+        "ship": "M. THOMAS",
+        "voyage": "2640E",
         "ports": [
          "东京",
          "常陆那柯",
