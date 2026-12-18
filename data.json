@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 10:29",
- "generated_iso": "2026-12-18T10:29:05",
+ "generated": "2026-12-18 14:51",
+ "generated_iso": "2026-12-18T14:51:40",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -1324,9 +1324,9 @@
        },
        {
         "text": "GLORY ZHENDONG 2648E·横滨/东京 T5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "T5",
         "ship": "GLORY ZHENDONG",
@@ -1607,9 +1607,9 @@
        },
        {
         "text": "GLORY GUANDONG 2649E·横滨/东京 T5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "T5",
         "ship": "GLORY GUANDONG",
@@ -1718,7 +1718,7 @@
    ],
    "stats": {
     "stop_n": 35,
-    "def_n": 33,
+    "def_n": 34,
     "active_rows": 173,
     "cancel_n": 23,
     "months": [
@@ -1894,9 +1894,9 @@
        },
        {
         "text": "GLORY ZHENDONG 2648E·横滨/东京 T5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "T5",
         "ship": "GLORY ZHENDONG",
@@ -2177,9 +2177,9 @@
        },
        {
         "text": "GLORY GUANDONG 2649E·横滨/东京 T5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "T5",
         "ship": "GLORY GUANDONG",
@@ -2447,9 +2447,9 @@
       "ships": [
        {
         "text": "SINOTRANS TIANJIN 2650E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "SKT5",
         "ship": "SINOTRANS TIANJIN",
@@ -2596,9 +2596,9 @@
        },
        {
         "text": "MILD TUNE 2647N·东京/横滨 STK7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "STK7",
         "ship": "MILD TUNE",
@@ -2691,9 +2691,9 @@
       "ships": [
        {
         "text": "SITC FANGCHENG 2627N·大阪/神户/博多 CJV2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "CJV2",
         "ship": "SITC FANGCHENG",
@@ -2804,9 +2804,9 @@
        },
        {
         "text": "SITC MACAO 2627N·大阪/神户 CVS2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "CVS2",
         "ship": "SITC MACAO",
@@ -2836,9 +2836,9 @@
        },
        {
         "text": "RESURGENCE 2638E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "SKT6",
         "ship": "RESURGENCE",
@@ -2863,9 +2863,9 @@
       "ships": [
        {
         "text": "VICTORY HONOR 2666E·大阪/神户/德山 S7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S7",
         "ship": "VICTORY HONOR",
@@ -2910,9 +2910,9 @@
       "ships": [
        {
         "text": "HALCYON 2648N·大阪/神户 S2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S2",
         "ship": "HALCYON",
@@ -2998,9 +2998,9 @@
       "ships": [
        {
         "text": "SINOTRANS TIANJIN 2652E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "SKT5",
         "ship": "SINOTRANS TIANJIN",
@@ -3377,7 +3377,7 @@
    ],
    "stats": {
     "stop_n": 15,
-    "def_n": 7,
+    "def_n": 17,
     "active_rows": 173,
     "cancel_n": 23,
     "months": [
