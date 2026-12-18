@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 17:04",
- "generated_iso": "2026-12-18T17:04:20",
+ "generated": "2026-12-18 17:10",
+ "generated_iso": "2026-12-18T17:10:52",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2786,9 +2786,9 @@
       "ships": [
        {
         "text": "SITC YOKKAICHI 2633N·东京/川崎/横滨/清水 CJV3",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "CJV3",
         "ship": "SITC YOKKAICHI",
@@ -2924,9 +2924,9 @@
        },
        {
         "text": "SITC MINGDE 2625N·名古屋/东京/横滨 VTX2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "VTX2",
         "ship": "SITC MINGDE",
@@ -3143,9 +3143,9 @@
        },
        {
         "text": "CONSCIENCE 2649N·东京/横滨 STK7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "STK7",
         "ship": "CONSCIENCE",
@@ -3374,8 +3374,8 @@
     ]
    ],
    "stats": {
-    "stop_n": 15,
-    "def_n": 25,
+    "stop_n": 16,
+    "def_n": 27,
     "active_rows": 172,
     "cancel_n": 24,
     "months": [
@@ -3431,9 +3431,9 @@
        },
        {
         "text": "CONSCIENCE 2649N·东京/横滨 STK7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "STK7",
         "ship": "CONSCIENCE",
