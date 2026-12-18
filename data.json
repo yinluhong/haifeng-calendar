@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-17 11:04",
- "generated_iso": "2026-12-17T11:04:18",
+ "generated": "2026-12-18 10:29",
+ "generated_iso": "2026-12-18T10:29:05",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -1719,8 +1719,8 @@
    "stats": {
     "stop_n": 35,
     "def_n": 33,
-    "active_rows": 174,
-    "cancel_n": 22,
+    "active_rows": 173,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -3192,16 +3192,18 @@
         "etd_guessed": false
        },
        {
-        "text": "SUNRISE DRAGON 2629N·名古屋 VTX2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "SUNRISE DRAGON 取消·名古屋/东京/横滨 VTX2",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "VTX2",
         "ship": "SUNRISE DRAGON",
         "voyage": "2629N",
         "ports": [
-         "名古屋"
+         "名古屋",
+         "东京",
+         "横滨"
         ],
         "etd": "12/29",
         "etd_guessed": false
@@ -3374,10 +3376,10 @@
     ]
    ],
    "stats": {
-    "stop_n": 14,
+    "stop_n": 15,
     "def_n": 7,
-    "active_rows": 174,
-    "cancel_n": 22,
+    "active_rows": 173,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -3477,16 +3479,18 @@
         "etd_guessed": false
        },
        {
-        "text": "SUNRISE DRAGON 2629N·名古屋 VTX2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
+        "text": "SUNRISE DRAGON 取消·名古屋/东京/横滨 VTX2",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
         "route": "VTX2",
         "ship": "SUNRISE DRAGON",
         "voyage": "2629N",
         "ports": [
-         "名古屋"
+         "名古屋",
+         "东京",
+         "横滨"
         ],
         "etd": "12/29",
         "etd_guessed": false
@@ -4068,8 +4072,8 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 174,
-    "cancel_n": 22,
+    "active_rows": 173,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
@@ -4392,8 +4396,8 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 174,
-    "cancel_n": 22,
+    "active_rows": 173,
+    "cancel_n": 23,
     "months": [
      "2026-10",
      "2026-11",
