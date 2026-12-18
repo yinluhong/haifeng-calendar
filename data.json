@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-18 14:51",
- "generated_iso": "2026-12-18T14:51:40",
+ "generated": "2026-12-18 15:06",
+ "generated_iso": "2026-12-18T15:06:07",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2478,9 +2478,9 @@
        },
        {
         "text": "SITC SHUNDE 2627N·大阪/神户 VTX1",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "VTX1",
         "ship": "SITC SHUNDE",
@@ -2536,9 +2536,9 @@
        },
        {
         "text": "YOUCAN 2638E·博多/门司 PSU",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "PSU",
         "ship": "YOUCAN",
@@ -2552,9 +2552,9 @@
        },
        {
         "text": "M. THOMAS 2638E·名古屋/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "SKT6",
         "ship": "M. THOMAS",
@@ -2579,9 +2579,9 @@
       "ships": [
        {
         "text": "RESURGENCE 2636E·大阪/神户/德山 S7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S7",
         "ship": "RESURGENCE",
@@ -2627,9 +2627,9 @@
       "ships": [
        {
         "text": "JJ SUN 2649N·大阪/神户 S2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S2",
         "ship": "JJ SUN",
@@ -2643,9 +2643,9 @@
        },
        {
         "text": "SITC WENDE 2625N·名古屋/东京/横滨 VTX2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "VTX2",
         "ship": "SITC WENDE",
@@ -3377,7 +3377,7 @@
    ],
    "stats": {
     "stop_n": 15,
-    "def_n": 17,
+    "def_n": 25,
     "active_rows": 173,
     "cancel_n": 23,
     "months": [
