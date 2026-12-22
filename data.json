@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-21 17:12",
- "generated_iso": "2026-12-21T17:12:26",
+ "generated": "2026-12-22 09:35",
+ "generated_iso": "2026-12-22T09:35:20",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2956,9 +2956,9 @@
       "ships": [
        {
         "text": "SITC QINGDAO 2631N·名古屋/四日市 CJV2",
-        "bg": "#D5D5E0",
-        "fg": "#4A4540",
-        "ab": "#C5C5D8",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "CJV2",
         "ship": "SITC QINGDAO",
@@ -3051,9 +3051,9 @@
       "ships": [
        {
         "text": "SITC DALIAN 2641N·东京/川崎/横滨/清水 CJV3",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "CJV3",
         "ship": "SITC DALIAN",
@@ -3374,7 +3374,7 @@
     ]
    ],
    "stats": {
-    "stop_n": 17,
+    "stop_n": 19,
     "def_n": 28,
     "active_rows": 172,
     "cancel_n": 24,
