@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-22 13:29",
- "generated_iso": "2026-12-22T13:29:42",
+ "generated": "2026-12-22 13:45",
+ "generated_iso": "2026-12-22T13:45:52",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -1719,13 +1719,14 @@
    "stats": {
     "stop_n": 35,
     "def_n": 34,
-    "active_rows": 172,
-    "cancel_n": 24,
+    "active_rows": 236,
+    "cancel_n": 25,
     "months": [
      "2026-10",
      "2026-11",
      "2026-12",
-     "2027-01"
+     "2027-01",
+     "2027-02"
     ]
    }
   },
@@ -3263,16 +3264,30 @@
       "in_month": false,
       "ships": [
        {
-        "text": "SINOTRANS TIANJIN 2701E·名古屋 SKT5",
+        "text": "SINOTRANS TIANJIN 取消 SKT5",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
+        "route": "SKT5",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2701E",
+        "ports": [],
+        "etd": "1/1",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY GUANDONG 2653E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
-        "route": "SKT5",
-        "ship": "SINOTRANS TIANJIN",
-        "voyage": "2701E",
+        "route": "T5",
+        "ship": "GLORY GUANDONG",
+        "voyage": "2653E",
         "ports": [
-         "名古屋"
+         "横滨",
+         "东京"
         ],
         "etd": "1/1",
         "etd_guessed": false
@@ -3376,13 +3391,14 @@
    "stats": {
     "stop_n": 19,
     "def_n": 30,
-    "active_rows": 172,
-    "cancel_n": 24,
+    "active_rows": 236,
+    "cancel_n": 25,
     "months": [
      "2026-10",
      "2026-11",
      "2026-12",
-     "2027-01"
+     "2027-01",
+     "2027-02"
     ]
    }
   },
@@ -3551,16 +3567,30 @@
       "in_month": true,
       "ships": [
        {
-        "text": "SINOTRANS TIANJIN 2701E·名古屋 SKT5",
+        "text": "SINOTRANS TIANJIN 取消 SKT5",
+        "bg": "#CFCFCF",
+        "fg": "#A6A6A6",
+        "ab": "#D2D2D2",
+        "cancelled": true,
+        "route": "SKT5",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2701E",
+        "ports": [],
+        "etd": "1/1",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY GUANDONG 2653E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
-        "route": "SKT5",
-        "ship": "SINOTRANS TIANJIN",
-        "voyage": "2701E",
+        "route": "T5",
+        "ship": "GLORY GUANDONG",
+        "voyage": "2653E",
         "ports": [
-         "名古屋"
+         "横滨",
+         "东京"
         ],
         "etd": "1/1",
         "etd_guessed": false
@@ -3697,6 +3727,22 @@
         ],
         "etd": "1/3",
         "etd_guessed": false
+       },
+       {
+        "text": "CONSERO 2650N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "CONSERO",
+        "voyage": "2650N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/3",
+        "etd_guessed": false
        }
       ]
      },
@@ -3713,6 +3759,22 @@
       "year": 2027,
       "in_month": true,
       "ships": [
+       {
+        "text": "JJ SUN 2651N·大阪/神户 S2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S2",
+        "ship": "JJ SUN",
+        "voyage": "2651N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/5",
+        "etd_guessed": false
+       },
        {
         "text": "SITC RUIDE 2701N·名古屋/东京/横滨 VTX2",
         "bg": "#E8E0D0",
@@ -3776,6 +3838,22 @@
         ],
         "etd": "1/7",
         "etd_guessed": false
+       },
+       {
+        "text": "SINOTRANS TIANJIN 2701E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2701E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/7",
+        "etd_guessed": false
        }
       ]
      },
@@ -3785,6 +3863,37 @@
       "year": 2027,
       "in_month": true,
       "ships": [
+       {
+        "text": "SNL NANJING 2702E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2702E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/8",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY ZHENDONG 2701E·横滨/东京 T5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "T5",
+        "ship": "GLORY ZHENDONG",
+        "voyage": "2701E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/8",
+        "etd_guessed": false
+       },
        {
         "text": "SITC SHUNDE 2701N·大阪/神户 VTX1",
         "bg": "#E8E0D0",
@@ -3858,6 +3967,23 @@
         ],
         "etd": "1/9",
         "etd_guessed": false
+       },
+       {
+        "text": "M. THOMAS 2701E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2701E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/9",
+        "etd_guessed": false
        }
       ]
      }
@@ -3868,7 +3994,57 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2703E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2703E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/10",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2703E·四日市/名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2703E",
+        "ports": [
+         "四日市",
+         "名古屋"
+        ],
+        "etd": "1/10",
+        "etd_guessed": false
+       },
+       {
+        "text": "MILD TUNE 2651N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "MILD TUNE",
+        "voyage": "2651N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/10",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 11,
@@ -3882,7 +4058,41 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "HALCYON 2652N·大阪/神户 S2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S2",
+        "ship": "HALCYON",
+        "voyage": "2652N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/12",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC WENDE 2701N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC WENDE",
+        "voyage": "2701N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/12",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 13,
@@ -3896,21 +4106,156 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC YOKKAICHI 2701N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC YOKKAICHI",
+        "voyage": "2701N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "1/14",
+        "etd_guessed": false
+       },
+       {
+        "text": "SINOTRANS TIANJIN 2702E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2702E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/14",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 15,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "GLORY GUANDONG 2702E·横滨/东京 T5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "T5",
+        "ship": "GLORY GUANDONG",
+        "voyage": "2702E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/15",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC XIN 2701N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC XIN",
+        "voyage": "2701N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/15",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 16,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC DALIAN 2701N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC DALIAN",
+        "voyage": "2701N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "1/16",
+        "etd_guessed": false
+       },
+       {
+        "text": "KOTA NAZAR 2653N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "KOTA NAZAR",
+        "voyage": "2653N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/16",
+        "etd_guessed": false
+       },
+       {
+        "text": "YOUCAN 2703E·博多/门司 PSU",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "PSU",
+        "ship": "YOUCAN",
+        "voyage": "2703E",
+        "ports": [
+         "博多",
+         "门司"
+        ],
+        "etd": "1/16",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2703E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2703E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/16",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -3919,7 +4264,73 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2705E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2705E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/17",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/17",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2705E·名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2705E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/17",
+        "etd_guessed": false
+       },
+       {
+        "text": "CONSCIENCE 2653N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "CONSCIENCE",
+        "voyage": "2653N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/17",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 18,
@@ -3933,7 +4344,41 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "GLORY SHANGHAI 2653N·大阪/神户 S2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S2",
+        "ship": "GLORY SHANGHAI",
+        "voyage": "2653N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/19",
+        "etd_guessed": false
+       },
+       {
+        "text": "TBN 2701N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "TBN",
+        "voyage": "2701N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/19",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 20,
@@ -3947,21 +4392,156 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC ANHE 2703N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC ANHE",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "1/21",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 22,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SINOTRANS TIANJIN 2703E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2703E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/22",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY ZHENDONG 2703E·横滨/东京 T5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "T5",
+        "ship": "GLORY ZHENDONG",
+        "voyage": "2703E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/22",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC ZHENGDE 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC ZHENGDE",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/22",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 23,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC SHENZHEN 2703N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC SHENZHEN",
+        "voyage": "2703N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "1/23",
+        "etd_guessed": false
+       },
+       {
+        "text": "HONG AN 2702N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "HONG AN",
+        "voyage": "2702N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/23",
+        "etd_guessed": false
+       },
+       {
+        "text": "SINOTRANS OSAKA 2704E·博多/门司 PSU",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "PSU",
+        "ship": "SINOTRANS OSAKA",
+        "voyage": "2704E",
+        "ports": [
+         "博多",
+         "门司"
+        ],
+        "etd": "1/23",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2704E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2704E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/23",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -3970,7 +4550,73 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2707E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2707E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "M. THOMAS 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2707E·名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2707E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "CONSERO 2701N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "CONSERO",
+        "voyage": "2701N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 25,
@@ -3984,7 +4630,41 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "JJ SUN 2701N·大阪/神户 S2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S2",
+        "ship": "JJ SUN",
+        "voyage": "2701N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/26",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC MINGDE 2703N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC MINGDE",
+        "voyage": "2703N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/26",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 27,
@@ -3998,21 +4678,156 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC FANGCHENG 2703N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC FANGCHENG",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "1/28",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 29,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SINOTRANS TIANJIN 2704E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2704E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY GUANDONG 2704E·横滨/东京 T5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "T5",
+        "ship": "GLORY GUANDONG",
+        "voyage": "2704E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC XINGDE 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC XINGDE",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 30,
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC YANTAI 2703N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC YANTAI",
+        "voyage": "2703N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC MACAO 2703N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "SITC MACAO",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "YOUCAN 2705E·博多/门司 PSU",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "PSU",
+        "ship": "YOUCAN",
+        "voyage": "2705E",
+        "ports": [
+         "博多",
+         "门司"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2705E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2705E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -4021,7 +4836,73 @@
       "month": 1,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2709E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2709E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2705E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2709E·名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2709E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "MILD TUNE 2702N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "MILD TUNE",
+        "voyage": "2702N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 1,
@@ -4035,7 +4916,25 @@
       "month": 2,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC RUIDE 2703N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC RUIDE",
+        "voyage": "2703N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "2/2",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 3,
@@ -4049,34 +4948,138 @@
       "month": 2,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC YOKKAICHI 2703N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC YOKKAICHI",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "2/4",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 5,
       "month": 2,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SINOTRANS TIANJIN 2705E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2705E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC SHUNDE 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC SHUNDE",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 6,
       "month": 2,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC DALIAN 2703N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC DALIAN",
+        "voyage": "2703N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       },
+       {
+        "text": "KOTA NAZAR 2703N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "KOTA NAZAR",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2706E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2706E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       }
+      ]
      }
     ]
    ],
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 172,
-    "cancel_n": 24,
+    "active_rows": 236,
+    "cancel_n": 25,
     "months": [
      "2026-10",
      "2026-11",
      "2026-12",
-     "2027-01"
+     "2027-01",
+     "2027-02"
     ]
    }
   },
@@ -4090,7 +5093,73 @@
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2707E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2707E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "M. THOMAS 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2707E·名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2707E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "CONSERO 2701N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "CONSERO",
+        "voyage": "2701N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 25,
@@ -4104,7 +5173,41 @@
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "JJ SUN 2701N·大阪/神户 S2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S2",
+        "ship": "JJ SUN",
+        "voyage": "2701N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/26",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC MINGDE 2703N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC MINGDE",
+        "voyage": "2703N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/26",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 27,
@@ -4118,21 +5221,156 @@
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC FANGCHENG 2703N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC FANGCHENG",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "1/28",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 29,
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SINOTRANS TIANJIN 2704E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2704E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
+        "text": "GLORY GUANDONG 2704E·横滨/东京 T5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "T5",
+        "ship": "GLORY GUANDONG",
+        "voyage": "2704E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC XINGDE 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC XINGDE",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 30,
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC YANTAI 2703N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC YANTAI",
+        "voyage": "2703N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC MACAO 2703N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "SITC MACAO",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "YOUCAN 2705E·博多/门司 PSU",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "PSU",
+        "ship": "YOUCAN",
+        "voyage": "2705E",
+        "ports": [
+         "博多",
+         "门司"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2705E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2705E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/30",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -4141,7 +5379,73 @@
       "month": 1,
       "year": 2027,
       "in_month": false,
-      "ships": []
+      "ships": [
+       {
+        "text": "VICTORY HONOR 2709E·大阪/神户/德山 S7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "S7",
+        "ship": "VICTORY HONOR",
+        "voyage": "2709E",
+        "ports": [
+         "大阪",
+         "神户",
+         "德山"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2705E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC TOYOHASHI 2709E·名古屋 SKT8(PST2)",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT8(PST2)",
+        "ship": "SITC TOYOHASHI",
+        "voyage": "2709E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "MILD TUNE 2702N·东京/横滨 STK7",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "STK7",
+        "ship": "MILD TUNE",
+        "voyage": "2702N",
+        "ports": [
+         "东京",
+         "横滨"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 1,
@@ -4155,7 +5459,25 @@
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC RUIDE 2703N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC RUIDE",
+        "voyage": "2703N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "2/2",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 3,
@@ -4169,21 +5491,124 @@
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC YOKKAICHI 2703N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC YOKKAICHI",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "2/4",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 5,
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SINOTRANS TIANJIN 2705E·横滨/东京 SKT4",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT4",
+        "ship": "SINOTRANS TIANJIN",
+        "voyage": "2705E",
+        "ports": [
+         "横滨",
+         "东京"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       },
+       {
+        "text": "SITC SHUNDE 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC SHUNDE",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 6,
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC DALIAN 2703N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC DALIAN",
+        "voyage": "2703N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       },
+       {
+        "text": "KOTA NAZAR 2703N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "KOTA NAZAR",
+        "voyage": "2703N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       },
+       {
+        "text": "SNL NANJING 2706E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2706E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "2/6",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -4192,7 +5617,25 @@
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "M. THOMAS 2705E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2705E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "2/7",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 8,
@@ -4206,7 +5649,25 @@
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC WENDE 2703N·名古屋/东京/横滨 VTX2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX2",
+        "ship": "SITC WENDE",
+        "voyage": "2703N",
+        "ports": [
+         "名古屋",
+         "东京",
+         "横滨"
+        ],
+        "etd": "2/9",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 10,
@@ -4220,21 +5681,93 @@
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC ANHE 2705N·大阪/神户/名古屋/四日市 CJV2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV2",
+        "ship": "SITC ANHE",
+        "voyage": "2705N",
+        "ports": [
+         "大阪",
+         "神户",
+         "名古屋",
+         "四日市"
+        ],
+        "etd": "2/11",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 12,
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC XIN 2703N·堺泉北/大阪/神户 VTX1",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "VTX1",
+        "ship": "SITC XIN",
+        "voyage": "2703N",
+        "ports": [
+         "堺泉北",
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/12",
+        "etd_guessed": false
+       }
+      ]
      },
      {
       "day": 13,
       "month": 2,
       "year": 2027,
       "in_month": true,
-      "ships": []
+      "ships": [
+       {
+        "text": "SITC SHENZHEN 2705N·东京/川崎/横滨/清水 CJV3",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CJV3",
+        "ship": "SITC SHENZHEN",
+        "voyage": "2705N",
+        "ports": [
+         "东京",
+         "川崎",
+         "横滨",
+         "清水"
+        ],
+        "etd": "2/13",
+        "etd_guessed": false
+       },
+       {
+        "text": "HONG AN 2704N·大阪/神户 CVS2",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "CVS2",
+        "ship": "HONG AN",
+        "voyage": "2704N",
+        "ports": [
+         "大阪",
+         "神户"
+        ],
+        "etd": "2/13",
+        "etd_guessed": false
+       }
+      ]
      }
     ],
     [
@@ -4394,13 +5927,14 @@
    "stats": {
     "stop_n": 0,
     "def_n": 0,
-    "active_rows": 172,
-    "cancel_n": 24,
+    "active_rows": 236,
+    "cancel_n": 25,
     "months": [
      "2026-10",
      "2026-11",
      "2026-12",
-     "2027-01"
+     "2027-01",
+     "2027-02"
     ]
    }
   }
