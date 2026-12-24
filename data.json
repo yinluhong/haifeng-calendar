@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-23 16:31",
- "generated_iso": "2026-12-23T16:31:36",
+ "generated": "2026-12-24 09:59",
+ "generated_iso": "2026-12-24T09:59:17",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2717,9 +2717,9 @@
        },
        {
         "text": "SNL NANJING 2654E·横滨/东京 SKT4",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "SKT4",
         "ship": "SNL NANJING",
@@ -2918,9 +2918,9 @@
       "ships": [
        {
         "text": "GLORY SHANGHAI 2650N·大阪/神户 S2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "S2",
         "ship": "GLORY SHANGHAI",
@@ -3133,7 +3133,7 @@
     ]
    ],
    "stats": {
-    "stop_n": 19,
+    "stop_n": 21,
     "def_n": 31,
     "active_rows": 182,
     "cancel_n": 13,
@@ -3221,9 +3221,9 @@
       "ships": [
        {
         "text": "GLORY SHANGHAI 2650N·大阪/神户 S2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#E8C0C0",
+        "fg": "#9A4040",
+        "ab": "#D8A8A8",
         "cancelled": false,
         "route": "S2",
         "ship": "GLORY SHANGHAI",
