@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-24 17:21",
- "generated_iso": "2026-12-24T17:21:28",
+ "generated": "2026-12-25 09:17",
+ "generated_iso": "2026-12-25T09:17:33",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2813,9 +2813,9 @@
        },
        {
         "text": "KOTA NAZAR 2650N·大阪/神户 CVS2",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "CVS2",
         "ship": "KOTA NAZAR",
@@ -2855,9 +2855,9 @@
       "ships": [
        {
         "text": "VICTORY HONOR 2668E·大阪/神户/德山 S7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S7",
         "ship": "VICTORY HONOR",
@@ -3134,7 +3134,7 @@
    ],
    "stats": {
     "stop_n": 21,
-    "def_n": 31,
+    "def_n": 33,
     "active_rows": 182,
     "cancel_n": 13,
     "months": [
@@ -3158,9 +3158,9 @@
       "ships": [
        {
         "text": "VICTORY HONOR 2668E·大阪/神户/德山 S7",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "S7",
         "ship": "VICTORY HONOR",
