@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-28 15:48",
- "generated_iso": "2026-12-28T15:48:05",
+ "generated": "2026-12-28 16:38",
+ "generated_iso": "2026-12-28T16:38:17",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -2208,9 +2208,9 @@
        },
        {
         "text": "GLORY ZHENDONG 2650E·横滨/东京 T5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
+        "bg": "#D5D5E0",
+        "fg": "#4A4540",
+        "ab": "#C5C5D8",
         "cancelled": false,
         "route": "T5",
         "ship": "GLORY ZHENDONG",
@@ -3134,7 +3134,7 @@
    ],
    "stats": {
     "stop_n": 21,
-    "def_n": 33,
+    "def_n": 34,
     "active_rows": 182,
     "cancel_n": 13,
     "months": [
@@ -3980,23 +3980,6 @@
         ],
         "etd": "1/16",
         "etd_guessed": false
-       },
-       {
-        "text": "RESURGENCE 2703E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT6",
-        "ship": "RESURGENCE",
-        "voyage": "2703E",
-        "ports": [
-         "东京",
-         "常陆那柯",
-         "仙台"
-        ],
-        "etd": "1/16",
-        "etd_guessed": false
        }
       ]
      }
@@ -4021,6 +4004,23 @@
          "大阪",
          "神户",
          "德山"
+        ],
+        "etd": "1/17",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
         ],
         "etd": "1/17",
         "etd_guessed": false
@@ -4266,23 +4266,6 @@
         ],
         "etd": "1/23",
         "etd_guessed": false
-       },
-       {
-        "text": "M. THOMAS 2703E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT6",
-        "ship": "M. THOMAS",
-        "voyage": "2703E",
-        "ports": [
-         "东京",
-         "常陆那柯",
-         "仙台"
-        ],
-        "etd": "1/23",
-        "etd_guessed": false
        }
       ]
      }
@@ -4307,6 +4290,23 @@
          "大阪",
          "神户",
          "德山"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
+        "text": "M. THOMAS 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
         ],
         "etd": "1/24",
         "etd_guessed": false
@@ -4552,23 +4552,6 @@
         ],
         "etd": "1/30",
         "etd_guessed": false
-       },
-       {
-        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT6",
-        "ship": "RESURGENCE",
-        "voyage": "2705E",
-        "ports": [
-         "东京",
-         "常陆那柯",
-         "仙台"
-        ],
-        "etd": "1/30",
-        "etd_guessed": false
        }
       ]
      }
@@ -4593,6 +4576,23 @@
          "大阪",
          "神户",
          "德山"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2705E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
         ],
         "etd": "1/31",
         "etd_guessed": false
@@ -4787,23 +4787,6 @@
         "ports": [
          "大阪",
          "神户"
-        ],
-        "etd": "2/6",
-        "etd_guessed": false
-       },
-       {
-        "text": "M. THOMAS 2705E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT6",
-        "ship": "M. THOMAS",
-        "voyage": "2705E",
-        "ports": [
-         "东京",
-         "常陆那柯",
-         "仙台"
         ],
         "etd": "2/6",
         "etd_guessed": false
@@ -4854,6 +4837,23 @@
         "etd_guessed": false
        },
        {
+        "text": "M. THOMAS 2703E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "M. THOMAS",
+        "voyage": "2703E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
+        ],
+        "etd": "1/24",
+        "etd_guessed": false
+       },
+       {
         "text": "SITC TOYOHASHI 2707E·名古屋 SKT8(PST2)",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -5094,23 +5094,6 @@
         ],
         "etd": "1/30",
         "etd_guessed": false
-       },
-       {
-        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT6",
-        "ship": "RESURGENCE",
-        "voyage": "2705E",
-        "ports": [
-         "东京",
-         "常陆那柯",
-         "仙台"
-        ],
-        "etd": "1/30",
-        "etd_guessed": false
        }
       ]
      }
@@ -5135,6 +5118,23 @@
          "大阪",
          "神户",
          "德山"
+        ],
+        "etd": "1/31",
+        "etd_guessed": false
+       },
+       {
+        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT6",
+        "ship": "RESURGENCE",
+        "voyage": "2705E",
+        "ports": [
+         "东京",
+         "常陆那柯",
+         "仙台"
         ],
         "etd": "1/31",
         "etd_guessed": false
@@ -5332,7 +5332,17 @@
         ],
         "etd": "2/6",
         "etd_guessed": false
-       },
+       }
+      ]
+     }
+    ],
+    [
+     {
+      "day": 7,
+      "month": 2,
+      "year": 2027,
+      "in_month": true,
+      "ships": [
        {
         "text": "M. THOMAS 2705E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
@@ -5347,19 +5357,10 @@
          "常陆那柯",
          "仙台"
         ],
-        "etd": "2/6",
+        "etd": "2/7",
         "etd_guessed": false
        }
       ]
-     }
-    ],
-    [
-     {
-      "day": 7,
-      "month": 2,
-      "year": 2027,
-      "in_month": true,
-      "ships": []
      },
      {
       "day": 8,
