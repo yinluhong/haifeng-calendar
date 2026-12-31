@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 09:28",
- "generated_iso": "2026-12-31T09:28:40",
+ "generated": "2026-12-31 13:41",
+ "generated_iso": "2026-12-31T13:41:27",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -3685,7 +3685,7 @@
         "etd_guessed": false
        },
        {
-        "text": "M. THOMAS 2701E·东京/常陆那柯/仙台 SKT6",
+        "text": "M. THOMAS 2701E·常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
@@ -3694,7 +3694,6 @@
         "ship": "M. THOMAS",
         "voyage": "2701E",
         "ports": [
-         "东京",
          "常陆那柯",
          "仙台"
         ],
