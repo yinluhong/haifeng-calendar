@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 09:26",
- "generated_iso": "2026-12-31T09:26:07",
+ "generated": "2026-12-31 09:28",
+ "generated_iso": "2026-12-31T09:28:40",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -3866,6 +3866,21 @@
       "in_month": true,
       "ships": [
        {
+        "text": "SNL NANJING 2703E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2703E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/15",
+        "etd_guessed": false
+       },
+       {
         "text": "GLORY GUANDONG 2702E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -3952,21 +3967,6 @@
         "ports": [
          "博多",
          "门司"
-        ],
-        "etd": "1/16",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2703E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2703E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "1/16",
         "etd_guessed": false
@@ -4152,6 +4152,21 @@
       "in_month": true,
       "ships": [
        {
+        "text": "SNL NANJING 2704E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2704E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/22",
+        "etd_guessed": false
+       },
+       {
         "text": "GLORY ZHENDONG 2703E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -4238,21 +4253,6 @@
         "ports": [
          "博多",
          "门司"
-        ],
-        "etd": "1/23",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2704E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2704E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "1/23",
         "etd_guessed": false
@@ -4438,6 +4438,21 @@
       "in_month": true,
       "ships": [
        {
+        "text": "SNL NANJING 2705E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2705E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
         "text": "GLORY GUANDONG 2704E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -4524,21 +4539,6 @@
         "ports": [
          "博多",
          "门司"
-        ],
-        "etd": "1/30",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2705E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2705E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "1/30",
         "etd_guessed": false
@@ -4708,6 +4708,21 @@
       "in_month": false,
       "ships": [
        {
+        "text": "SNL NANJING 2706E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2706E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       },
+       {
         "text": "SITC SHUNDE 2703N·堺泉北/大阪/神户 VTX1",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -4762,21 +4777,6 @@
         "ports": [
          "大阪",
          "神户"
-        ],
-        "etd": "2/6",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2706E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2706E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "2/6",
         "etd_guessed": false
@@ -4980,6 +4980,21 @@
       "in_month": false,
       "ships": [
        {
+        "text": "SNL NANJING 2705E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2705E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "1/29",
+        "etd_guessed": false
+       },
+       {
         "text": "GLORY GUANDONG 2704E·横滨/东京 T5",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -5066,21 +5081,6 @@
         "ports": [
          "博多",
          "门司"
-        ],
-        "etd": "1/30",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2705E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2705E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "1/30",
         "etd_guessed": false
@@ -5250,6 +5250,21 @@
       "in_month": true,
       "ships": [
        {
+        "text": "SNL NANJING 2706E·名古屋 SKT5",
+        "bg": "#E8E0D0",
+        "fg": "#5A4A30",
+        "ab": "#DACFC0",
+        "cancelled": false,
+        "route": "SKT5",
+        "ship": "SNL NANJING",
+        "voyage": "2706E",
+        "ports": [
+         "名古屋"
+        ],
+        "etd": "2/5",
+        "etd_guessed": false
+       },
+       {
         "text": "SITC SHUNDE 2703N·堺泉北/大阪/神户 VTX1",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
@@ -5304,21 +5319,6 @@
         "ports": [
          "大阪",
          "神户"
-        ],
-        "etd": "2/6",
-        "etd_guessed": false
-       },
-       {
-        "text": "SNL NANJING 2706E·名古屋 SKT5",
-        "bg": "#E8E0D0",
-        "fg": "#5A4A30",
-        "ab": "#DACFC0",
-        "cancelled": false,
-        "route": "SKT5",
-        "ship": "SNL NANJING",
-        "voyage": "2706E",
-        "ports": [
-         "名古屋"
         ],
         "etd": "2/6",
         "etd_guessed": false
