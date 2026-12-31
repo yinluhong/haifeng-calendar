@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-31 14:15",
- "generated_iso": "2026-12-31T14:15:47",
+ "generated": "2026-12-31 16:39",
+ "generated_iso": "2026-12-31T16:39:45",
  "months": {
   "2026-11": {
    "year": 2026,
@@ -3971,13 +3971,13 @@
         "etd_guessed": false
        },
        {
-        "text": "RESURGENCE 2703E·东京/常陆那柯/仙台 SKT6",
+        "text": "SITC HOCHIMINH 2703E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT6",
-        "ship": "RESURGENCE",
+        "ship": "SITC HOCHIMINH",
         "voyage": "2703E",
         "ports": [
          "东京",
@@ -4077,14 +4077,14 @@
         "etd_guessed": false
        },
        {
-        "text": "TBN 2701N·名古屋/东京/横滨 VTX2",
+        "text": "SITC FUJIAN 2703N·名古屋/东京/横滨 VTX2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "VTX2",
-        "ship": "TBN",
-        "voyage": "2701N",
+        "ship": "SITC FUJIAN",
+        "voyage": "2703N",
         "ports": [
          "名古屋",
          "东京",
@@ -4363,13 +4363,13 @@
         "etd_guessed": false
        },
        {
-        "text": "SITC MINGDE 2703N·名古屋/东京/横滨 VTX2",
+        "text": "RESURGENCE 2703N·名古屋/东京/横滨 VTX2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "VTX2",
-        "ship": "SITC MINGDE",
+        "ship": "RESURGENCE",
         "voyage": "2703N",
         "ports": [
          "名古屋",
@@ -4543,13 +4543,13 @@
         "etd_guessed": false
        },
        {
-        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "text": "SITC HOCHIMINH 2705E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT6",
-        "ship": "RESURGENCE",
+        "ship": "SITC HOCHIMINH",
         "voyage": "2705E",
         "ports": [
          "东京",
@@ -4905,13 +4905,13 @@
         "etd_guessed": false
        },
        {
-        "text": "SITC MINGDE 2703N·名古屋/东京/横滨 VTX2",
+        "text": "RESURGENCE 2703N·名古屋/东京/横滨 VTX2",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "VTX2",
-        "ship": "SITC MINGDE",
+        "ship": "RESURGENCE",
         "voyage": "2703N",
         "ports": [
          "名古屋",
@@ -5085,13 +5085,13 @@
         "etd_guessed": false
        },
        {
-        "text": "RESURGENCE 2705E·东京/常陆那柯/仙台 SKT6",
+        "text": "SITC HOCHIMINH 2705E·东京/常陆那柯/仙台 SKT6",
         "bg": "#E8E0D0",
         "fg": "#5A4A30",
         "ab": "#DACFC0",
         "cancelled": false,
         "route": "SKT6",
-        "ship": "RESURGENCE",
+        "ship": "SITC HOCHIMINH",
         "voyage": "2705E",
         "ports": [
          "东京",
